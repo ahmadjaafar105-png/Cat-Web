@@ -5,299 +5,103 @@
   <title>All About Cats</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <style>
-    * {
-      box-sizing: border-box;
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdfaf5;
       margin: 0;
       padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-
-    body {
-      background: #fdfaf5;
       color: #333;
-      line-height: 1.6;
     }
 
     header {
-      background: linear-gradient(135deg, #ffb6c1, #ffd27f);
+      background: #ffb6c1;
+      padding: 1rem 2rem;
       color: #222;
-      padding: 1.5rem 2rem;
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    header h1 {
-      font-size: 1.8rem;
+      align-items: center;
     }
 
     nav a {
       margin-left: 1rem;
       text-decoration: none;
       color: #222;
-      font-weight: 600;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
+      font-weight: bold;
     }
 
     main {
       max-width: 900px;
       margin: 2rem auto;
-      padding: 0 1rem 3rem;
-    }
-
-    section {
-      margin-bottom: 3rem;
+      padding: 0 1rem;
     }
 
     h2 {
-      margin-bottom: 0.75rem;
-      font-size: 1.6rem;
-      color: #444;
-    }
-
-    p {
-      margin-bottom: 0.75rem;
-    }
-
-    .hero {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1.5rem;
-      margin-bottom: 2rem;
-    }
-
-    .hero-text {
-      flex: 1 1 250px;
-    }
-
-    .hero-img {
-      flex: 1 1 250px;
-      text-align: center;
-    }
-
-    .hero-img div {
-      width: 260px;
-      height: 260px;
-      border-radius: 50%;
-      background: url("https://placekitten.com/400/400") center/cover no-repeat;
-      margin: 0 auto;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-    }
-
-    .facts-list li {
-      margin-left: 1.2rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 1rem 1.2rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    }
-
-    .card h3 {
       margin-bottom: 0.5rem;
-      font-size: 1.2rem;
     }
 
-    .mood-generator {
-      background: #fff7e6;
+    /* Gallery styling */
+    #gallery {
+      margin-top: 2rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery-grid img {
+      width: 100%;
       border-radius: 12px;
-      padding: 1rem 1.2rem;
-      border: 1px solid #ffd27f;
-    }
-
-    .mood-generator button {
-      background: #ffb6c1;
-      border: none;
-      padding: 0.5rem 1rem;
-      border-radius: 999px;
-      cursor: pointer;
-      font-weight: 600;
-      margin-top: 0.5rem;
-    }
-
-    .mood-generator button:hover {
-      background: #ff9fb0;
-    }
-
-    .mood-text {
-      margin-top: 0.75rem;
-      font-style: italic;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
     }
 
     footer {
       text-align: center;
-      padding: 1.5rem 1rem;
+      padding: 1.5rem;
       background: #fff;
+      margin-top: 2rem;
       border-top: 1px solid #eee;
-      font-size: 0.9rem;
-      color: #777;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.5rem;
-      }
     }
   </style>
 </head>
+
 <body>
   <header>
     <h1>All About Cats</h1>
     <nav>
       <a href="#about">About</a>
-      <a href="#care">Care</a>
-      <a href="#breeds">Breeds</a>
-      <a href="#fun">Fun</a>
+      <a href="#gallery">Gallery</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="about">
-      <div class="hero-text">
-        <h2>Why cats are awesome</h2>
-        <p>
-          Cats are curious, graceful, and full of personality. Whether they’re zooming around the house
-          at 3 a.m. or curled up in a sunbeam, they have a way of making life more interesting.
-        </p>
-        <p>
-          This little site gives you a quick tour of cat facts, basic care tips, and a few fun things
-          that make cats so lovable.
-        </p>
-      </div>
-      <div class="hero-img">
-        <div aria-label="Cute cat photo"></div>
-      </div>
+    <section id="about">
+      <h2>Why Cats Are Awesome</h2>
+      <p>
+        Cats are curious, graceful, and full of personality. Whether they’re zooming around the house
+        or curled up in a sunbeam, they always make life more interesting.
+      </p>
     </section>
 
-    <section>
-      <h2>Quick cat facts</h2>
-      <ul class="facts-list">
-        <li>Cats can sleep 12–16 hours a day.</li>
-        <li>They communicate with body language, meows, and purrs.</li>
-        <li>A slow blink from a cat is often a sign of trust.</li>
-        <li>Each cat has a unique personality—some are bold, others are shy or silly.</li>
-      </ul>
-    </section>
+    <!-- CAT GALLERY SECTION -->
+    <section id="gallery">
+      <h2>Cat Gallery</h2>
+      <p>Enjoy some adorable cat photos.</p>
 
-    <section id="care">
-      <h2>Basic cat care</h2>
-      <div class="card-grid">
-        <article class="card">
-          <h3>Food & water</h3>
-          <p>
-            Cats need fresh water and a balanced diet made for their age and health. Avoid giving them
-            lots of human food—many things we eat aren’t safe for them.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Litter box</h3>
-          <p>
-            Keep the litter box clean and in a quiet spot. Most cats prefer a clean box and may avoid it
-            if it smells too strong.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Play & enrichment</h3>
-          <p>
-            Toys, scratching posts, and climbing spots help cats stay active and mentally stimulated.
-            Even 10–15 minutes of play can make a big difference.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Health</h3>
-          <p>
-            Regular vet checkups, vaccines, and parasite prevention keep cats healthy. If a cat’s behavior
-            suddenly changes, it can be a sign something’s wrong.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="breeds">
-      <h2>Popular cat breeds</h2>
-      <div class="card-grid">
-        <article class="card">
-          <h3>Domestic Shorthair</h3>
-          <p>
-            Not a single breed, but a mix of many. They come in all colors and personalities and are some
-            of the most common house cats.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Siamese</h3>
-          <p>
-            Known for their striking blue eyes and vocal nature. Siamese cats are social and often bond
-            closely with their humans.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Maine Coon</h3>
-          <p>
-            Large, fluffy, and gentle. Maine Coons are sometimes called “gentle giants” and often enjoy
-            being around people.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Persian</h3>
-          <p>
-            Long-haired and calm, Persians usually enjoy a relaxed lifestyle. Their coats need regular
-            grooming to stay tangle-free.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="fun">
-      <h2>Cat mood generator</h2>
-      <div class="mood-generator">
-        <p>Click the button to get a random “cat mood” for today.</p>
-        <button id="mood-btn">Generate mood</button>
-        <p class="mood-text" id="mood-text">Your cat is currently… mysterious.</p>
+      <div class="gallery-grid">
+        <img src="https://placekitten.com/300/300" alt="Cat 1">
+        <img src="https://placekitten.com/301/300" alt="Cat 2">
+        <img src="https://placekitten.com/300/301" alt="Cat 3">
+        <img src="https://placekitten.com/302/300" alt="Cat 4">
+        <img src="https://placekitten.com/303/300" alt="Cat 5">
+        <img src="https://placekitten.com/300/302" alt="Cat 6">
       </div>
     </section>
   </main>
 
   <footer>
-    Made with love for cats. Customize this page with your own photos, stories, and favorite cat facts.
+    Made with love for cats.
   </footer>
-
-  <script>
-    const moods = [
-      "zooming around the house at top speed.",
-      "curled up in a warm laundry pile.",
-      "staring out the window, plotting world domination.",
-      "politely judging your life choices.",
-      "purring like a tiny engine.",
-      "hiding in a cardboard box fortress.",
-      "demanding snacks… again.",
-      "knocking something off the table, just because."
-    ];
-
-    const moodBtn = document.getElementById("mood-btn");
-    const moodText = document.getElementById("mood-text");
-
-    moodBtn.addEventListener("click", () => {
-      const randomMood = moods[Math.floor(Math.random() * moods.length)];
-      moodText.textContent = "Your cat is currently… " + randomMood;
-    });
-  </script>
 </body>
 </html>
